@@ -21,3 +21,11 @@
 
 * Internships
 - [[id:3b3f5e28-220e-4292-935e-f0bc2bbf980c][nvidia internship]] 
+
+* Cluster bookmarks
+- [[file:/ssh:cchmc-cluster:/data/weirauchlab/project/vtr/HPV][HPV]]
+
+
+* Free headshots
+- [[https://cchmc.sharepoint.com/sites/marketing-and-communications-support/sitepages/employee-portraits.aspx?ga=chb_planning_%26_communication%7Ehub_at_work%7Este_marketing_and_communications_support][headshot link]]
+

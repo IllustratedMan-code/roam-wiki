@@ -20,3 +20,7 @@ This is the entry point for all the nodes
 - [[id:2da4d9fd-2ced-469a-a678-d80988e132a7][Making talks]]
 - [[id:5abf662b-feb2-48d2-99a4-3fc4bdb8d6ea][Tutorials]]
 - [[id:a6bd79b7-c5c8-44d2-9f35-65dd2256d9fc][linguistics]] 
+- [[id:262abde3-63fe-4467-bcc5-c46d17cec7b8][books to read]] 
+- [[id:b00fd6e5-50be-4b43-a4d9-b9978217294e][Music]] 
+- [[id:313c4908-3631-44c1-b58f-f5c1049ca744][hiking]] 
+- [[id:0665814f-e756-4a07-acf0-c8e1dc3ea37f][Astronomy]] 
