@@ -1,0 +1,9 @@
+:PROPERTIES:
+:ID:       8bea7d34-1871-46ec-9a81-a7ee2587b672
+:END:
+#+title: cellgemma
+#+filetags: TODO
+
+
+Google model to predict effect of treatments on cell behavior
+/data/weirauchlab/databank/appdata/cellgemma

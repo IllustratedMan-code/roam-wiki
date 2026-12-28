@@ -22,10 +22,14 @@ important, but not at the cost of readability and more importantly
 maintainability. It is important to limit the scope of any singular
 change by the agent.
 
+Task type is important. One off projects will almost always be more
+efficiently implemented by an agent.
+
 
 
 * Use-cases
 - Adding a simple feature to a large codebase
+- Acting as a coding guide
 
 
 * Platforms
@@ -33,3 +37,22 @@ change by the agent.
 
 * Science platforms
 - [[id:42b8b8ec-6bc7-4262-ac4a-fea28e163582][claude-science]] 
+
+
+
+* Agent platforms
+** Open source (model agnostic)
+- [[https://opencode.ai/][Opencode]]
+- [[Aider][https://aider.chat/]]
+
+** Model specific
+- [[https://claude.com/product/claude-code][(Anthropic) Claude code]]
+- [[https://openai.com/codex/][(OpenAI) codex]]
+- [[https://antigravity.google/][(Google) Antigravity]]
+
+
+
+* Claude code experience notes
+- Ability to determine the context of the current codebase is
+  amazingly benificial compared to the browser-based chat window
+- Will try to read current installation for more information 

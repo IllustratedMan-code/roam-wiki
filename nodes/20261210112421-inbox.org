@@ -1,0 +1,36 @@
+:PROPERTIES:
+:ID:       530f8aef-7223-42bb-87c5-a93ba86b3ca5
+:END:
+#+title: inbox
+
+
+- reli output lists of variants
+  - cancer variants
+
+- union of all chip seq peaks
+  - HPV16 HCT116
+  - also all peaks
+  - what is the size of this peak set?
+  - number of variants in gwas catalog overlapping peak set
+  - potentially limit to just cancers
+  - "disease" selector in reli
+
+
+- copy ebv vtr paper (lump strains together, just use vtrs)
+  - separately in 2 cells lines
+
+
+- Start with RNA-seq
+- no figure 1B
+- deg down deg up
+- 1E will be more challenging
+
+- Molly can find loci (figure2A)
+- B through F
+
+
+- run an all by all to recreate the all by all that molly did
+
+
+- insert vtr upstream of tp63
+- frt site is normal insertion

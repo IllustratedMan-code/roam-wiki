@@ -24,8 +24,9 @@
 
 * Cluster bookmarks
 - [[file:/ssh:cchmc-cluster:/data/weirauchlab/project/vtr/HPV][HPV]]
-
-
+[[file:/ssh:cchmc-cluster:/data/weirauchlab/team/dexzb9/src/disease_reli_genes/main.nf]]
+[[file:/ssh:cchmc-cluster:/data/weirauchlab/team/dexzb9/src/disease_reli_peaks/main.nf]]
+[[file:/ssh:cchmc-cluster:/data/weirauchlab/team/dexzb9/reli_sandbox/pipeline/example_params.yaml]]
 * Free headshots
 - [[https://cchmc.sharepoint.com/sites/marketing-and-communications-support/sitepages/employee-portraits.aspx?ga=chb_planning_%26_communication%7Ehub_at_work%7Este_marketing_and_communications_support][headshot link]]
 
